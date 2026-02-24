@@ -1,0 +1,22 @@
+﻿@model List<Product>
+
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<div class="row">
+    <div class="col-md-3">Product Name</div>
+    <div class="col-md-3"> Picture </div>
+    <div class="col-md-3"> Quantity</div>
+    <div class="col-md-3"> Price</div>
+</div>
+@foreach(var item in Model){
+
+    <div class="row">
+        <div class="col-md-3">@item.Name</div>
+        <div class="col-md-3"> <img src="@item.Image" /> </div>
+        <div class="col-md-3">@item.Quantity</div>
+        <div class="col-md-3">@item.Price</div>
+    </div>
+}
